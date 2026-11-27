@@ -3,7 +3,9 @@ import { Image } from "astro:assets";
 import DetailPostLayout from "../../layouts/DetailPostLayout.astro";
 import TechSpecPlate from "../../components/farline/TechSpecPlate.astro";
 import SakiPropElement from "../../components/saki/SakiPropElement.astro";
+import Icon from "../../components/Icon.astro";
 
+import imgCertificate from "../../assets/projects/dapurtwin/sertifikat-gtnic.webp";
 import imgCover from "../../assets/projects/dapurtwin/cover-dapurtwin.png";
 import imgOverview from "../../assets/projects/dapurtwin/overview.png";
 import imgMenuResep from "../../assets/projects/dapurtwin/menu_resep.png";
@@ -13,15 +15,15 @@ import imgLaporan from "../../assets/projects/dapurtwin/laporan.png";
 ---
 
 <DetailPostLayout
-	title="DapurTwin — Fullstack F&B Operational & POS SaaS | Portfolio"
-	description="Ekosistem operasional F&B terpadu dengan Smart Recipe BOM, sinkronisasi stok atomik, KDS real-time, dan kalkulasi HPP otomatis."
-	keywords="DapurTwin, F&B SaaS, POS, Next.js, Supabase, PostgreSQL, Recipe BOM, HPP Calculator, KDS, inventory management"
+	title="DapurTwin: Sistem Operasional Dapur, Smart Recipe BOM & HPP Otomatis | Portfolio"
+	description="Ekosistem operasional F&B terpadu peraih Juara 1 Web Development GTNIC 2026. Dilengkapi Smart Recipe BOM, sinkronisasi stok atomik, KDS real-time, dan kalkulasi HPP otomatis."
+	keywords="DapurTwin, GTNIC 2026, Juara 1 Web Development, F&B SaaS, POS, Next.js, Supabase, PostgreSQL, Recipe BOM, HPP Calculator, KDS, inventory management"
 >
 	<div class="post">
 		<main class="post-wrapper">
 			<TechSpecPlate
 				title="DapurTwin: Sistem Operasional Dapur, Smart Recipe BOM & HPP Otomatis"
-				tag="FULLSTACK F&B OPERATIONAL & POS SAAS"
+				tag="JUARA 1 WEB DEVELOPMENT — GTNIC 2026"
 				demoUrl="https://gtnich.vercel.app"
 				githubUrl="https://github.com/juliusmarselinus/gtnich"
 				videoUrl="https://youtu.be/6CZ2BkhhyW0?si=5aWg4MK0X5nfJ5OR"
@@ -51,6 +53,37 @@ import imgLaporan from "../../assets/projects/dapurtwin/laporan.png";
 			<!-- Role & System Architecture -->
 			<section class="iteration-section">
 				<div class="content">
+					<!-- Award & Competition Certificate -->
+					<div class="iteration-card border-bottom">
+						<div class="iteration-header">
+							<span class="saki-prop-badge"><SakiPropElement name="trophy" size={28} /></span>
+							<div class="iteration-title-group">
+								<h3 class="post-title">Penghargaan Juara 1 Web Development — GTNIC 2026</h3>
+								<span class="tech-pill pg award-pill">
+									<Icon icon="trophy" size="0.95rem" color="#f7d252" />
+									<span>Juara 1 Nasional</span>
+								</span>
+							</div>
+						</div>
+						<div class="iteration-body">
+							<figure class="screenshot-figure">
+								<Image
+									src={imgCertificate}
+									alt="Sertifikat Juara 1 Web Development Garda Tech National Innovation Competition 2026 - Kevin Sakia Putra"
+									loading="lazy"
+									decoding="async"
+									class="screenshot-img"
+								/>
+							</figure>
+							<p>
+								DapurTwin meraih <strong>Juara 1 Web Development</strong> pada ajang kompetisi nasional <strong>Garda Tech National Innovation Competition (GTNIC) 2026</strong> bertema <em>“Innovation for a Better Future”</em> yang diselenggarakan oleh Garda Tech (No. Sertifikat: <code>015/STF/JUA/GTNIC/GARDA-TECH/XI/2026</code>).
+							</p>
+							<p>
+								Penilaian juri menyoroti efektivitas solusi digital terhadap tantangan nyata UMKM F&B: implementasi <strong>Smart Recipe BOM</strong> dengan konversi unit bertingkat, <strong>kalkulasi HPP otomatis</strong> yang akurat hingga per gram bumbu, dan sinkronisasi pesanan multi-aktor antara kasir, meja makan, serta koki dapur.
+							</p>
+						</div>
+					</div>
+
 					<div class="iteration-card border-bottom">
 						<div class="iteration-header">
 							<span class="saki-prop-badge"><SakiPropElement name="laptop" size={28} /></span>
@@ -347,6 +380,15 @@ import imgLaporan from "../../assets/projects/dapurtwin/laporan.png";
 		&.pg {
 			border-color: rgba(51, 103, 145, 0.6);
 			color: #5ea8d8;
+		}
+		&.award-pill {
+			display: inline-flex;
+			align-items: center;
+			gap: 0.35rem;
+			border-color: rgba(217, 119, 6, 0.35);
+			color: #92600A;
+			background: rgba(245, 158, 11, 0.12);
+			font-weight: 600;
 		}
 	}
 

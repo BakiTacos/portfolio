@@ -34,20 +34,21 @@ export const projectItems: ProjectItem[] = [
 		tags: ['NEXT.JS', 'SUPABASE', 'POSTGRESQL', 'ALGORITHM', 'AWARD', 'COLLABORATION']
 	},
 	{
-		title: "DapurTwin — Fullstack F&B Operational & POS SaaS",
-		title_en: "Smart Recipe BOM, Dynamic HPP & Real-Time Kitchen Display System",
+		title: "DapurTwin — Sistem Operasional Dapur, Smart Recipe BOM & HPP Otomatis",
+		title_en: "1st Place Winner (Juara 1 Web Development) — GTNIC 2026",
 		date: "2026-11-15",
 		url: "https://gtnich.vercel.app",
 		detail: "/detail/dapurtwin",
 		cover: [
 			'dapurtwin/cover-dapurtwin.png',
+			'dapurtwin/sertifikat-gtnic.webp',
 			'dapurtwin/overview.png',
 			'dapurtwin/menu_resep.png',
 			'dapurtwin/proses_pesanan.png',
 			'dapurtwin/kondisi_bahan.png',
 			'dapurtwin/laporan.png'
 		],
-		tags: ['NEXT.JS', 'SUPABASE', 'POSTGRESQL', 'POS & KDS', 'F&B SAAS', 'BOM ENGINE']
+		tags: ['NEXT.JS', 'SUPABASE', 'POSTGRESQL', 'POS & KDS', 'AWARD', 'JUARA 1', 'BOM ENGINE']
 	},
 	{
 		title: "Tukang.in — On-Demand Home Service & Technician Marketplace",

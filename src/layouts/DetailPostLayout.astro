@@ -106,6 +106,7 @@ const { title, description, keywords } = Astro.props;
         --color-300: #5A5864;
         --color-400: #6E6B78;
         --color-700: #E5DEC9;
+        --color-800: #EFE9DD;
         --color-999: #FCF8F2;
         --color-999-rgb: 252, 248, 242;
         --border: #E5DEC9;
@@ -125,6 +126,15 @@ const { title, description, keywords } = Astro.props;
         display: flex;
         flex-direction: column;
         justify-content: space-between;
+
+        p code {
+          background-color: #EFE9DD;
+          color: #1E1B24;
+          border: 1px solid #E5DEC9;
+          padding: 2px 7px;
+          border-radius: 4px;
+          font-weight: 600;
+        }
       }
 
       /* Background Decorations */
